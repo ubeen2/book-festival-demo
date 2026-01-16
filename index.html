@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AR투어 - UI Prototype</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app" id="app">
+    <!-- ========== SPLASH ========== -->
+    <section class="screen is-active" data-screen="splash">
+     <div class="splash">
+         <div class="splash-logo" aria-hidden="true">📚</div>
+         <div class="splash-title">AR투어</div>
+         <div class="splash-sub">대구 학생 책 축제 스탬프투어</div>
+     </div>
+    </section>
+
+    <!-- ========== LOGIN ========== -->
+    <section class="screen" data-screen="login">
+      <div class="login-bg">
+        <div class="login-center">
+          <div class="login-hero">
+            <div class="hero-img" aria-hidden="true"></div>
+
+            <h1 class="hero-title">
+              내손의 책 내삶의 힘<br/>
+              <span class="hero-title-strong">AR투어</span>
+            </h1>
+            <p class="hero-sub">독서와 체험을 함께하는 AR투어</p>
+
+            <div class="stack gap-12">
+              <button class="btn btn-kakao">
+                <span class="icon-bubble" aria-hidden="true"></span>
+                카카오로 시작하기
+              </button>
+              <button class="btn btn-naver">
+                <span class="icon-n" aria-hidden="true">N</span>
+                네이버로 시작하기
+              </button>
+              <button class="btn btn-ghost">비회원 둘러보기</button>
+            </div>
+          </div>
+
+          <div class="login-footer">
+            <a class="link-muted" href="#">서비스 이용약관</a>
+            <span class="dot">|</span>
+            <a class="link-muted" href="#">개인정보 처리방침</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 로그인 화면에서는 탭바 숨김 -->
+    </section>
+
+    <!-- ========== HOME ========== -->
+    <section class="screen" data-screen="home">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-badge" aria-hidden="true"></span>
+          <span class="brand-title">대구시교육청</span>
+        </div>
+        <div class="topbar-actions">
+          <button class="icon-btn" aria-label="알림">🔔</button>
+          <button class="icon-btn" aria-label="사용자">👤</button>
+        </div>
+      </header>
+
+      <main class="content">
+        <div class="hero-card">
+          <div class="hero-meta">
+            <span class="pill pill-white">📅 2025.01.01 ~ 2025.12.31</span>
+          </div>
+          <h2 class="hero-card-title">2025 대구 학생 책 축제 스탬프투어</h2>
+          <p class="hero-card-sub">책을 읽고, 참여하고, 기록을 경험해요</p>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <div class="stat-label">획득 스탬프</div>
+            <div class="stat-value"><span class="accent-orange">0</span></div>
+          </div>
+          <div class="stat">
+            <div class="stat-label">참여 프로그램</div>
+            <div class="stat-value"><span class="accent-green">5</span></div>
+          </div>
+          <div class="stat">
+            <div class="stat-label">보유 쿠폰</div>
+            <div class="stat-value"><span class="accent-blue">3</span></div>
+          </div>
+        </div>
+
+        <button class="btn btn-primary btn-wide">내 주변 프로그램 참여하기</button>
+        <button class="btn btn-ghost btn-wide">전체 행사 지도 보기</button>
+
+        <div class="chips">
+          <button class="chip is-on">전체</button>
+          <button class="chip">학생</button>
+          <button class="chip">학부모</button>
+          <button class="chip">일반시민</button>
+          <button class="chip">교직원</button>
+        </div>
+
+        <h3 class="section-title">추천 프로그램</h3>
+
+        <div class="list">
+          <article class="card-row">
+            <div class="card-row-title">독서와 창작의 만남</div>
+            <div class="tag tag-green">참여가능</div>
+            <div class="card-row-sub">🕒 2025.02.15 14:00 · 📍 대구 중앙도서관</div>
+          </article>
+
+          <article class="card-row">
+            <div class="card-row-title">학생 독서 워크숍</div>
+            <div class="tag tag-green">참여가능</div>
+            <div class="card-row-sub">🕒 2025.02.20 15:00 · 📍 동성로 책방</div>
+          </article>
+
+          <article class="card-row">
+            <div class="card-row-title">학부모 교육 특강</div>
+            <div class="tag tag-green">참여가능</div>
+            <div class="card-row-sub">🕒 2025.02.25 10:00 · 📍 수성못 책이야기</div>
+          </article>
+
+          <article class="card-row">
+            <div class="card-row-title">시민 북콘서트</div>
+            <div class="tag tag-green">참여가능</div>
+            <div class="card-row-sub">🕒 2025.03.01 19:00 · 📍 김광석길 도서관</div>
+          </article>
+        </div>
+      </main>
+
+      <nav class="tabbar">
+        <button class="tab is-active" data-go="home">홈</button>
+        <button class="tab" data-go="map">투어탐색</button>
+        <button class="tab" data-go="stamp">내스탬프</button>
+        <button class="tab" data-go="rewards">보상</button>
+        <button class="tab" data-go="mypage">마이페이지</button>
+      </nav>
+    </section>
+
+    <!-- ========== MAP ========== -->
+    <section class="screen" data-screen="map">
+      <header class="topbar">
+        <div class="title-row">
+          <h2 class="page-title">장소 안내</h2>
+          <button class="icon-btn" aria-label="목록">☰ 목록</button>
+        </div>
+      </header>
+
+      <main class="content">
+        <div class="map-area">
+          <div class="map-hint">주변에서 참여 가능한 장소를 찾고 있어요</div>
+
+          <div class="pin pin-me" title="현재 위치"></div>
+          <div class="pin pin-1" title="스팟"></div>
+          <div class="pin pin-2" title="스팟"></div>
+          <div class="pin pin-3" title="스팟"></div>
+          <div class="mascot" title="마스코트"></div>
+        </div>
+
+        <h3 class="section-title">현재 위치 기준 참여 가능 프로그램</h3>
+
+        <div class="list">
+          <article class="place-card">
+            <div class="place-title">독서와 창작의 만남</div>
+            <div class="place-sub">대구 중앙도서관</div>
+            <div class="place-meta">0m</div>
+          </article>
+
+          <article class="place-card">
+            <div class="place-title">시민 북콘서트</div>
+            <div class="place-sub">김광석길 도서관</div>
+            <div class="place-meta">2.5km</div>
+          </article>
+
+          <article class="place-card">
+            <div class="place-title">학부모 교육 특강</div>
+            <div class="place-sub">수성못 책이야기</div>
+            <div class="place-meta">5.8km</div>
+          </article>
+
+          <article class="place-card">
+            <div class="place-title">학생 독서 워크숍</div>
+            <div class="place-sub">동성로 책방</div>
+            <div class="place-meta">597m</div>
+          </article>
+        </div>
+      </main>
+
+      <nav class="tabbar">
+        <button class="tab" data-go="home">홈</button>
+        <button class="tab is-active" data-go="map">투어탐색</button>
+        <button class="tab" data-go="stamp">내스탬프</button>
+        <button class="tab" data-go="rewards">보상</button>
+        <button class="tab" data-go="mypage">마이페이지</button>
+      </nav>
+    </section>
+
+    <!-- ========== STAMP ========== -->
+    <section class="screen" data-screen="stamp">
+      <header class="topbar">
+        <h2 class="page-title">내 스탬프</h2>
+        <div class="pill pill-green">0개</div>
+      </header>
+
+      <main class="content">
+        <div class="progress-card">
+          <div class="progress-title">달성도</div>
+          <div class="progress-meta"><strong>0</strong> / 12</div>
+          <div class="progressbar"><div class="progressbar-fill" style="width: 0%"></div></div>
+        </div>
+
+        <div class="stamp-grid">
+          <div class="stamp is-empty">1</div>
+          <div class="stamp is-empty">2</div>
+          <div class="stamp is-empty">3</div>
+          <div class="stamp is-empty">4</div>
+          <div class="stamp is-locked">5</div>
+          <div class="stamp is-locked">6</div>
+          <div class="stamp is-locked">7</div>
+          <div class="stamp is-locked">8</div>
+          <div class="stamp is-locked">9</div>
+          <div class="stamp is-locked">10</div>
+          <div class="stamp is-locked">11</div>
+          <div class="stamp is-locked">12</div>
+        </div>
+
+        <div class="mission-card">
+          <h3 class="section-title">미션 달성도</h3>
+          <div class="mission">
+            <div class="mission-left">
+              <div class="bullet"></div>
+              <div class="mission-text">5개 스탬프 수집</div>
+            </div>
+            <span class="badge">진행중</span>
+          </div>
+          <div class="mission">
+            <div class="mission-left">
+              <div class="bullet"></div>
+              <div class="mission-text">10개 스탬프 수집</div>
+            </div>
+            <span class="badge">진행중</span>
+          </div>
+        </div>
+
+        <h3 class="section-title">참여 기록</h3>
+        <div class="card-row muted">아직 참여 기록이 없어요</div>
+      </main>
+
+      <nav class="tabbar">
+        <button class="tab" data-go="home">홈</button>
+        <button class="tab" data-go="map">투어탐색</button>
+        <button class="tab is-active" data-go="stamp">내스탬프</button>
+        <button class="tab" data-go="rewards">보상</button>
+        <button class="tab" data-go="mypage">마이페이지</button>
+      </nav>
+    </section>
+
+    <!-- ========== REWARDS ========== -->
+    <section class="screen" data-screen="rewards">
+      <header class="topbar">
+        <h2 class="page-title">보상</h2>
+      </header>
+
+      <main class="content">
+        <div class="segment">
+          <button class="seg is-on">쿠폰리워드</button>
+          <button class="seg">사용자 랭킹</button>
+        </div>
+
+        <div class="coupon coupon-orange">
+          <div class="coupon-title">도서할인권 10%</div>
+          <div class="coupon-sub">대구 지역 참여 서점에서 사용 가능</div>
+          <div class="coupon-line"></div>
+          <div class="coupon-row">
+            <div class="coupon-left">쿠폰 코드</div>
+            <div class="coupon-right">202500-202600</div>
+          </div>
+          <div class="coupon-row">
+            <div class="coupon-left">사용기간</div>
+            <div class="coupon-right">2025.01.01 ~ 2026.12.31</div>
+          </div>
+          <button class="btn btn-white btn-wide">사용하기</button>
+        </div>
+
+        <div class="coupon coupon-orange">
+          <div class="coupon-title">책 축제 입장권</div>
+          <div class="coupon-sub">2025 대구 학생 책 축제 무료 입장</div>
+          <div class="coupon-line"></div>
+          <div class="coupon-row">
+            <div class="coupon-left">쿠폰 코드</div>
+            <div class="coupon-right">202501-EVENT</div>
+          </div>
+          <div class="coupon-row">
+            <div class="coupon-left">사용기간</div>
+            <div class="coupon-right">2025.04.01 ~ 2025.04.30</div>
+          </div>
+          <button class="btn btn-white btn-wide">사용하기</button>
+        </div>
+
+        <div class="coupon coupon-orange">
+          <div class="coupon-title">카페 음료 쿠폰</div>
+          <div class="coupon-sub">북카페 음료 1잔 무료</div>
+          <div class="coupon-line"></div>
+          <div class="coupon-row">
+            <div class="coupon-left">쿠폰 코드</div>
+            <div class="coupon-right">202502-CAFE</div>
+          </div>
+          <div class="coupon-row">
+            <div class="coupon-left">사용기간</div>
+            <div class="coupon-right">2025.01.01 ~ 2025.06.30</div>
+          </div>
+          <button class="btn btn-white btn-wide">사용하기</button>
+        </div>
+
+        <div class="info-card">
+          <div class="info-title">ℹ 쿠폰 사용 안내</div>
+          <ul class="info-list">
+            <li>쿠폰은 지정된 사용처에서만 사용할 수 있습니다.</li>
+            <li>쿠폰 사용 시 쿠폰 코드를 제시해주세요.</li>
+            <li>스탬프 5개 획득 시 추가 쿠폰이 지급됩니다.</li>
+            <li>스탬프 10개 획득 시 특별 쿠폰이 지급됩니다.</li>
+            <li>사용 완료된 쿠폰은 재사용할 수 없습니다.</li>
+          </ul>
+        </div>
+      </main>
+
+      <nav class="tabbar">
+        <button class="tab" data-go="home">홈</button>
+        <button class="tab" data-go="map">투어탐색</button>
+        <button class="tab" data-go="stamp">내스탬프</button>
+        <button class="tab is-active" data-go="rewards">보상</button>
+        <button class="tab" data-go="mypage">마이페이지</button>
+      </nav>
+    </section>
+
+    <!-- ========== MYPAGE ========== -->
+    <section class="screen" data-screen="mypage">
+      <header class="topbar">
+        <h2 class="page-title">마이페이지</h2>
+      </header>
+
+      <main class="content">
+        <div class="profile-card">
+          <div class="avatar" aria-hidden="true"></div>
+          <div class="profile-text">
+            <div class="profile-name">네이버 사용자</div>
+            <div class="profile-sub">네이버 로그인</div>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <div class="stat-label">획득 스탬프</div>
+            <div class="stat-value"><span class="accent-orange">0</span></div>
+          </div>
+          <div class="stat">
+            <div class="stat-label">참여 프로그램</div>
+            <div class="stat-value"><span class="accent-green">5</span></div>
+          </div>
+          <div class="stat">
+            <div class="stat-label">보유 쿠폰</div>
+            <div class="stat-value"><span class="accent-blue">3</span></div>
+          </div>
+        </div>
+
+        <div class="menu">
+          <button class="menu-item">참여 기록 <span class="chev">›</span></button>
+          <button class="menu-item">내 쿠폰 보기 <span class="pill pill-green">3</span> <span class="chev">›</span></button>
+          <button class="menu-item">
+            알림 설정
+            <span class="switch is-on" aria-hidden="true"><span class="knob"></span></span>
+          </button>
+          <button class="menu-item">개인정보 처리방침 <span class="chev">›</span></button>
+          <button class="menu-item">서비스 이용약관 <span class="chev">›</span></button>
+          <button class="menu-item">고객센터 / 문의 <span class="chev">›</span></button>
+        </div>
+
+        <button class="btn btn-outline-red btn-wide">↩ 로그아웃</button>
+
+        <div class="footer-muted">
+          대구광역시교육청 AR투어<br/>
+          버전 1.0.0
+        </div>
+      </main>
+
+      <nav class="tabbar">
+        <button class="tab" data-go="home">홈</button>
+        <button class="tab" data-go="map">투어탐색</button>
+        <button class="tab" data-go="stamp">내스탬프</button>
+        <button class="tab" data-go="rewards">보상</button>
+        <button class="tab is-active" data-go="mypage">마이페이지</button>
+      </nav>
+    </section>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
